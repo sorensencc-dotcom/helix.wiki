@@ -13,6 +13,12 @@ Helix orchestrates these authorities:
 
 Helix owns session lifecycle, correlation identity, local persistence, and the fail-closed orchestration boundary.
 
+## Architecture
+
+![Helix architecture](helix-architecture.svg)
+
+[Open the standalone architecture diagram](helix-architecture.html)
+
 ## Start here
 
 - [Repository README](README)
