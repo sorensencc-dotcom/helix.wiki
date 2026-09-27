@@ -1,3 +1,11 @@
+<!--
+title: "Helix"
+status: active
+owner: chris
+last-reviewed: 2026-09-27
+brand: helix
+-->
+
 # Helix
 
 Helix is a local Windows personal-assistant foundation for governed engineering work. It provides a durable local daemon, operator-facing CLI/browser surfaces, encrypted ordinary-session persistence, and explicit boundaries to the systems that supply knowledge, model routing, and execution.
